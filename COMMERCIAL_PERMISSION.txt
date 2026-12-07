@@ -1,0 +1,51 @@
+LIMITED COMMERCIAL PERMISSION
+Modular Bookshelf Lighting System
+Copyright (c) 2026 Ross Naheedy
+https://naheedy.com/ross
+
+In addition to the rights granted under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0), Ross Naheedy grants the following limited,
+royalty-free commercial permission for original project material
+covered by that license, including adaptations of that material.
+
+1. Physical products only. You may make and sell up to four physical
+   products per calendar month incorporating the licensed designs.
+   A complete assembled system sold as one unit counts as one product.
+   A separately sold component counts as one product. Multiple systems
+   or separately usable products sold together count individually.
+
+2. The allowance is non-cumulative. Unused allowances expire at the
+   end of each calendar month and cannot be carried forward.
+
+3. The limit applies to each seller in aggregate across all sales
+   channels, including trade shows, craft fairs, online marketplaces,
+   personal websites and direct sales. Multiple accounts, storefronts
+   or agents acting for the same seller do not create extra allowances.
+
+4. Attribution must accompany each sale in a reasonable manner, such
+   as in the listing, packaging or accompanying documentation:
+   "Based on the Modular Bookshelf Lighting System by Ross Naheedy,
+   https://naheedy.com. CC BY-NC-SA 4.0 with limited commercial
+   permission." Identify modifications where applicable.
+
+5. This permission does not authorize selling, paywalling or otherwise
+   commercially distributing digital design files, including SCAD,
+   STL, SVG and modified versions of those files.
+
+6. This permission grants no rights to third-party artwork or other
+   separately licensed material. Obtain any necessary permissions
+   from the respective rights holders.
+
+7. Commercial use beyond this permission requires separate written
+   authorization from the copyright holder, to the extent such use
+   requires authorization under applicable law.
+
+Except for the limited commercial activity expressly authorized above,
+the terms of CC BY-NC-SA 4.0 continue to apply. Nothing in this permission
+restricts rights already granted by that license or by applicable law.
+The Creative Commons license itself is not modified.
+
+The intent is to encourage hobbyists and small-scale makers to build,
+customize and sell their work without authorizing mass commercialization
+of the project.

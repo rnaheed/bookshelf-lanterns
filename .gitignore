@@ -1,0 +1,11 @@
+# Editor temporary and backup files
+*.swp
+*.swo
+*~
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+
+# OpenSCAD backup directory
+backups/
