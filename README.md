@@ -25,7 +25,12 @@ Print fit-test pieces before committing to a full assembly. Printer tolerances, 
 
 **Reflector assembly:** Keep the two LED feed wires independent. If necessary, twist only their very tips together to feed them through the upper bore. Do not force the 14 AWG support into place; it may damage the LED wires. Check electrical continuity and LED operation after insertion.
 
-Detailed assembly documentation is forthcoming. Verify the wiring, component ratings and fit before powering an assembly.
+A detailed, illustrated assembly guide covering the electronics,
+wiring, and mechanical assembly is available on the project website.
+
+[Bookshelf Lanterns Assembly Guide](https://naheedy.com/ross/bookshelf-lanterns-assembly-guide/)
+
+Verify the wiring, component ratings and fit before powering an assembly.
 
 ## Third-Party Artwork
 
